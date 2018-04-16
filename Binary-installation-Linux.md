@@ -9,7 +9,7 @@ Double click on the AppImage to start the Relay GUI.
 
 ## deb
 Debian installer (Requires sudo)
-Start the application via "R4201A08 Relay Control" shortcut in the launcher.
+Start the application via ```R4201A08 Relay Control``` shortcut in the launcher.
 
 ## tar.bz2
 Contains binary executables which can be extracted anywhere on the disk.
