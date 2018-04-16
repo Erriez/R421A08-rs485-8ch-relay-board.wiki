@@ -14,7 +14,7 @@ Start the application via "R4201A08 Relay Control" shortcut in the launcher.
 ## tar.bz2
 Contains binary executables which can be extracted anywhere on the disk.
 
-* modbus: MODBUS commandline interface.
-* modbus_gui: MODBUS GUI.
-* relay: Relay commandline interface.
-* relay_gui: Relay GUI.
+* ```modbus```: MODBUS commandline interface.
+* ```modbus_gui```: MODBUS GUI.
+* ```relay```: Relay commandline interface.
+* ```relay_gui```: Relay GUI.
