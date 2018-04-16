@@ -1,4 +1,4 @@
-1. Please visit the [release page](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/releases) and download the Windows installer ```R421A08_Relay_Control_setup_vX.X.X.exe```.
+1. Download the Windows installer ```R421A08_Relay_Control_setup_vX.X.X.exe``` from [release page](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/releases).
 
 2. Double click the setup to install.
 
