@@ -29,12 +29,15 @@ $ sudo apt-get install python3-dev libgtk2.0-dev libgtk-3-dev freeglut3 freeglut
 
 # Clone GIT project
 $ sudo apt-get install git
+$ mkdir ~/projects
+$ cd ~/projects
 $ git clone https://github.com/Erriez/R421A08-rs485-8ch-relay-board.git
 
 # Install virtualenv
 $ sudo apt-get install virtualenv
 
 # Create virtualenv with Python3
+$ cd ~/projects/R421A08-rs485-8ch-relay-board
 $ virtualenv --python=python3 venv
 
 # Activate virtualenv
