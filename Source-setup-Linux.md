@@ -10,6 +10,9 @@ $ python -m pip install pyserial
 $ python3 -m pip install pyserial
 ```
 
+### Download and extract latest source code without GIT
+[Source code (tar.gz)](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/releases)
+
 Note: Only the commandline versions can be started, such as:
 * ```$ python3 modbus.py --help```
 * ```$ python3 relay.py --help```
