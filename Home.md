@@ -4,7 +4,7 @@ This is an initial Wiki page (under development):
 
 * [Binary installation Windows](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Binary-installation-Windows)
 * [Binary installation Linux](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Binary-installation-Linux)
-* Source setup Windows
+* [Source setup Windows](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Source-setup-Windows)
 * [Source setup Linux](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Source-setup-Linux)
 * Run Python examples
 * Build GUI with wxFormBuilder
