@@ -1,4 +1,4 @@
-## Minimum easy setup commandline
+## Minimum easy setup relay commandline
 
 **Python 2**:
 ```
@@ -11,14 +11,14 @@ $ python3 -m pip install pyserial
 ```
 
 Note: Only the commandline versions can be started, such as:
-* ```$ python modbus.py --help```
-* ```$ python relay.py --help```
-* ```$ python examples/getting_started.py```
+* ```$ python3 modbus.py --help```
+* ```$ python3 relay.py --help```
+* ```$ python3 examples/getting_started.py```
 
 
 ## Full setup including wxPython
 
-Note: wxPython must be build from source which  takes about 15..30 minutes.
+Note: wxPython must be [build from source](https://wxpython.org/blog/2017-08-17-builds-for-linux-with-pip/index.html) which  takes about 15..30 minutes.
 
 ```
 # Install system dependencies, including wxPython
