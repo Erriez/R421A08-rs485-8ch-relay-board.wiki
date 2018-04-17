@@ -23,34 +23,48 @@ Note: Only the commandline versions can be started, such as:
 
 Note: wxPython must be [build from source](https://wxpython.org/blog/2017-08-17-builds-for-linux-with-pip/index.html) which  takes about 15..30 minutes.
 
+**Install system dependencies, including wxPython**
 ```
-# Install system dependencies, including wxPython
 $ sudo apt-get install python3-dev libgtk2.0-dev libgtk-3-dev freeglut3 freeglut3-dev libgstreamer-plugins-base0.10-dev libwebkitgtk-dev libwebkitgtk-3.0-dev libjpeg-dev libtiff-dev libsdl1.2-dev libnotify-dev
+```
 
-# Clone GIT project
+**Clone GIT project**
+```
 $ sudo apt-get install git
 $ mkdir ~/projects
 $ cd ~/projects
 $ git clone https://github.com/Erriez/R421A08-rs485-8ch-relay-board.git
+```
 
-# Install virtualenv
+**Install virtualenv**
+```
 $ sudo apt-get install virtualenv
+```
 
-# Create virtualenv with Python3
+**Create virtualenv with Python3**
+```
 $ cd ~/projects/R421A08-rs485-8ch-relay-board
 $ virtualenv --python=python3 venv
+```
 
-# Activate virtualenv
+**Activate virtualenv**
+```
 $ source venv/bin/activate
+```
 
-# Install Python requirements in virtualenv
+**Install Python requirements in virtualenv**
+```
 (venv) $ python -m pip install -r requirements.txt
+```
 
-# Start commandline scripts
+**Start commandline scripts**
+```
 (venv) $ python ./modbus.py --help
 (venv) $ python ./relay.py --help
+```
 
-# Start GUI
+**Start GUI**
+```
 (venv) $ python ./relay_gui.py
 (venv) $ python ./modbus_gui.py
 (venv) $ python examples/wxpython_toggle.py
@@ -60,26 +74,36 @@ $ source venv/bin/activate
 
 wxPython v4.0.1 (Phoenix) requires an updated wxFormBuilder which must be build from source. For this reason, apt-get wxFormBuilder cannot be used.
 
+**Install system dependencies**
 ```
-# Install system dependencies:
 $ sudo apt-get install libwxgtk3.0-dev libwxgtk-media3.0-dev libboost-dev
+```
 
-# Clone sources:
+**Clone sources**
+```
 $ git clone --recursive --depth=1 https://github.com/wxFormBuilder/wxFormBuilder
+```
 
-# Build sources:
+**Build sources**
+```
 cd wxFormBuilder
 ./create_build_files4.sh
 cd build/3.0/gmake
 make config=release
+```
 
-# Start wxFormBuilder
+**Start wxFormBuilder**
+```
 cd ../../../output/bin/
 ./wxformbuilder
+```
 
-# Create shortcut (Replace <PATH> with the path to wxFormBuilder)
+**Create shortcut (Replace <PATH> with the path to wxFormBuilder)**
+```
 $ gedit ~/.local/share/applications/wxFormBuilder.desktop
+```
 
+```
 [Desktop Entry]
 Encoding=UTF-8
 Version=1.0
