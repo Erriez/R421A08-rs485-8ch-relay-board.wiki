@@ -7,6 +7,6 @@ This is an initial Wiki page (under development):
 * [Source setup Windows](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Source-setup-Windows)
 * [Source setup Linux](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Source-setup-Linux)
 * [Run Python examples](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Run-Python-examples)
-* Build GUI with wxFormBuilder
+* [Build GUI with wxFormBuilder](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Build-GUI-with-wxFormBuilder)
 * Run unit tests
 * R421A08 relay MODBUS commands
