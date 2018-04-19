@@ -34,9 +34,30 @@ Done
 ### MODBUS Monitor command
 
 ```
+python modbus.py COM3 monitor --help
+usage: modbus.py <SERIAL_PORT> monitor [-h] [-a <ADDRESS>]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -a <ADDRESS>, --address <ADDRESS>
+                        Address of the board [0..63] (Set DIP switches)
+```
+
+```
 (venv) > python modbus.py COM3 monitor
 Monitor receiving frames from all addresses.
 Press CTRL+C to abort.
+RX 16 Bytes:  02 06 00 02 01 00 29 9A 01 06 00 02 01 00 29 9A
+RX 16 Bytes:  01 06 00 01 01 00 D9 9A 01 06 00 01 01 00 D9 9A
+RX 16 Bytes:  01 06 00 01 02 00 D9 6A 01 06 00 01 02 00 D9 6A
+RX 16 Bytes:  01 06 00 01 03 00 D8 FA 01 06 00 01 03 00 D8 FA
+...
+
+python modbus.py COM3 monitor --address 1
+Monitor receiving frames from address 1 only.
+Press CTRL+C to abort.
+RX 16 Bytes:  01 06 00 01 02 00 D9 6A 01 06 00 01 02 00 D9 6A
+...
 ```
 
 ## Relay
