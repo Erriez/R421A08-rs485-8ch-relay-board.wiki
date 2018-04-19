@@ -25,7 +25,30 @@ optional arguments:
 ### Send MODBUS command
 
 ```
+(venv) > python modbus.py COM3 send --help
+usage: modbus.py <SERIAL_PORT> send [-h] [-n] <FRAME>
+
+positional arguments:
+  <FRAME>              ASCII frame, for example: ":010600010100" or "01 06 00
+                       01 01 00" or "0x01, 0x06, 0x00, 0x01, 0x01, 0x00". CRC
+                       is automatically added to the end of the frame, or can
+                       be omitted with the--no-append-crc option.
+
+optional arguments:
+  -h, --help           show this help message and exit
+  -n, --no-append-crc  Do not append CRC at the end of <FRAME>
+
 (venv) > python modbus.py COM3 send ":010600010100"
+TX  8 Bytes:  01 06 00 01 01 00 D9 9A
+RX  8 Bytes:  01 06 00 01 01 00 D9 9A
+Done
+
+(venv) > python modbus.py COM3 send "01 06 00 01 01 00 D9 9A" --no-append-crc
+TX  8 Bytes:  01 06 00 01 01 00 D9 9A
+RX  8 Bytes:  01 06 00 01 01 00 D9 9A
+Done
+
+(venv) > python modbus.py COM3 send "0x01, 0x06, 0x00, 0x01, 0x01, 0x00"
 TX  8 Bytes:  01 06 00 01 01 00 D9 9A
 RX  8 Bytes:  01 06 00 01 01 00 D9 9A
 Done
@@ -34,7 +57,7 @@ Done
 ### MODBUS Monitor command
 
 ```
-python modbus.py COM3 monitor --help
+(venv) > python modbus.py COM3 monitor --help
 usage: modbus.py <SERIAL_PORT> monitor [-h] [-a <ADDRESS>]
 
 optional arguments:
@@ -53,7 +76,7 @@ RX 16 Bytes:  01 06 00 01 02 00 D9 6A 01 06 00 01 02 00 D9 6A
 RX 16 Bytes:  01 06 00 01 03 00 D8 FA 01 06 00 01 03 00 D8 FA
 ...
 
-python modbus.py COM3 monitor --address 1
+(venv) > python modbus.py COM3 monitor --address 1
 Monitor receiving frames from address 1 only.
 Press CTRL+C to abort.
 RX 16 Bytes:  01 06 00 01 02 00 D9 6A 01 06 00 01 02 00 D9 6A
@@ -133,7 +156,7 @@ Done
 ### Relay 3 delay 5 seconds
 
 ```
-python relay.py COM3 1 delay 3 -d 5
+(venv) > python relay.py COM3 1 delay 3 -d 5
 Relay 3 delay...
 Done
 ```
@@ -142,7 +165,7 @@ Done
 
 Replace ```<CMD>``` with on, off or toggle.
 ```
-python relay.py COM3 1 <CMD> *
+(venv) > python relay.py COM3 1 <CMD> *
 All relays <CMD>...
 Done
 ```
@@ -152,7 +175,19 @@ Done
 Replace ```<CMD>``` with on, off or toggle.
 Use multiple relay numbers separated with spaces.
 ```
-python relay.py COM3 1 <CMD> 1 2 3
+(venv) > python relay.py COM3 1 <CMD> 1 2 3
 Relays 1, 2, 3 <CMD>...
+Done
+```
+
+### Verbose print ASCII frame
+
+Replace ```<CMD>``` with on, off or toggle.
+Use multiple relay numbers separated with spaces.
+```
+(venv) > python relay.py COM3 1 on 1 -v
+Relay 1 on...
+TX  8 Bytes:  01 06 00 01 01 00 D9 9A
+RX  8 Bytes:  01 06 00 01 01 00 D9 9A
 Done
 ```
