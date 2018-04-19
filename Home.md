@@ -8,4 +8,3 @@
 * [Commandline](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Commandline)
 * [Build GUI with wxFormBuilder](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Build-GUI-with-wxFormBuilder)
 * [Run unit tests](https://github.com/Erriez/R421A08-rs485-8ch-relay-board/wiki/Run-unit-tests)
-* R421A08 relay MODBUS commands
