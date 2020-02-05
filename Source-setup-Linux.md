@@ -114,3 +114,23 @@ Path=<PATH>/wxFormBuilder/output/bin
 Exec=<PATH>/wxFormBuilder/output/bin/wxformbuilder
 Name[en_US]=wxFormBuilder.desktop
 ```
+
+## Possible build fixes
+
+```sh
+# E: Unable to locate package libgstreamer-plugins-base0.10-dev
+sudo apt install -y libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
+
+# source/util.c:6:10: fatal error: Python.h: No such file or directory
+#      #include <Python.h>
+#               ^~~~~~~~~~
+sudo apt-get install python3-dev
+
+# No package 'gtk+-3.0' found
+sudo apt-get install build-essential libgtk-3-dev
+
+# configure: error: OpenGL libraries not available
+# Error running configure
+# ERROR: failed building wxWidgets
+sudo apt-get install libglw1-mesa libglw1-mesa-dev
+```
